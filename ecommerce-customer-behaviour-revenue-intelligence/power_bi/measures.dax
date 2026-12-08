@@ -1,8 +1,0 @@
-Total Revenue GBP = SUM(sales_lines[revenue])
-Total Orders = DISTINCTCOUNT(sales_lines[order_id])
-Total Units = SUM(sales_lines[quantity])
-Average Order Value GBP = DIVIDE([Total Revenue GBP], [Total Orders], 0)
-Active Customers = DISTINCTCOUNT(sales_lines[customer_id])
-Repeat Customers = COUNTROWS(FILTER(customer_rfm, customer_rfm[frequency] > 1))
-Repeat Customer Rate = DIVIDE([Repeat Customers], COUNTROWS(customer_rfm), 0)
-Average Recency Days = AVERAGE(customer_rfm[recency_days])
