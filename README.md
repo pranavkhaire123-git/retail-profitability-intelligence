@@ -67,4 +67,4 @@ Run `sql/schema.sql`, load the processed CSV, then run `sales_analysis.sql`, `pr
 No cost, inventory, CAC, return-reason, marketing-spend or delivery timestamp fields. RFM is dataset-relative, discount correlation is not causation, and shipping days measure order-to-ship only.
 
 ## Author
-**Siddharth** · [GitHub: Sjhere11](https://github.com/Sjhere11)
+**pranavkhaire123** · [GitHub: pranavkhaire123](https://github.com/pranavkhaire123)
