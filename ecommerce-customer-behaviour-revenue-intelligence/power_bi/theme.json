@@ -1,0 +1,14 @@
+{
+  "name": "Revenue Intelligence",
+  "dataColors": [
+    "#2457A7",
+    "#00A6A6",
+    "#F4A261",
+    "#E76F51",
+    "#6C63A8",
+    "#7A9E7E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#233044",
+  "tableAccent": "#2457A7"
+}
